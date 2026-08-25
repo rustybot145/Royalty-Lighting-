@@ -213,8 +213,9 @@ a{color:inherit}
 @media (prefers-reduced-motion:reduce){[data-reveal]{opacity:1;transform:none;transition:none}}
 
 /* ── services: six text cards, no photography ────────────── */
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line-soft)}
-@media (max-width:980px){.cards{grid-template-columns:repeat(2,1fr)}}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line-soft)}
+@media (max-width:1180px){.cards{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:860px){.cards{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:620px){.cards{grid-template-columns:1fr}}
 
 .card{
@@ -249,12 +250,6 @@ a{color:inherit}
 }
 .spec li:last-child{border-bottom:0}
 
-/* the seventh service is the odd one out — exterior, and a truck fitment —
-   so it takes the last row on its own instead of leaving two dead cells */
-.card--wide{grid-column:1/-1}
-.card--wide p{max-width:64ch}
-.card--wide .spec{display:flex;flex-wrap:wrap;gap:0 clamp(20px,3vw,44px);border-bottom:1px solid var(--line-soft)}
-.card--wide .spec li{border-bottom:0}
 
 /* ── process: an editorial list, not boxes ───────────────── */
 .flow{list-style:none;margin:0;padding:0;border-top:1px solid var(--line-soft)}

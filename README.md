@@ -42,7 +42,7 @@ most of what's on the feed.
    survived. `images/favicon.png` is the crown cropped out of it.
 5. **Services.** The seven cards are the real list, given by the shop: starlight
    headliner, ambient lighting, blackout kits, suede headliner, suede pillars,
-   suede visors, audio + LED track bars. The blackout card names the service and
+   suede visors, rock lights, audio + LED track bars. The blackout card names the service and
    quotes per vehicle on purpose — no description was given, so none was invented.
    The same seven are the checkboxes on step 1 of the quote form; keep them in
    sync if the list changes.

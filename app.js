@@ -294,6 +294,12 @@ if (form) {
       : []),
     ...(picked("Blackout kit") ? [[2, "Blackout", val("blackNote") || "Details to follow"]] : []),
     ...(anySuede() ? [[2, "Suede extras", checked("suede").join(", ") || "None"]] : []),
+    ...(picked("Rock lights")
+      ? [
+          [2, "Rock light pods", val("pods")],
+          [2, "Rock light placement", checked("rock").join(", ") || "Not decided yet"],
+        ]
+      : []),
     ...(picked("Audio & LED track bar") ? [[2, "Track bar", checked("track").join(", ") || "Not decided yet"]] : []),
     [3, "Timing", when()],
     [4, "Name", val("name") || "—"],
