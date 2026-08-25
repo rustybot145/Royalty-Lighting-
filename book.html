@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Get a quote — Royalty Lighting, Waddell AZ</title>
+<meta name="description" content="Tell us what you drive and what you want done, and get a real number back — labor and materials in one figure.">
+<meta name="theme-color" content="#060409">
+<meta name="robots" content="noindex">
+<link rel="icon" href="images/favicon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Instrument+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="sky sky--page" id="pageSky" aria-hidden="true"></div>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav" id="nav">
+  <a class="brand" href="index.html" aria-label="Royalty Lighting, home">
+    <img src="images/logo.png" alt="Royalty Lighting" width="760" height="361">
+  </a>
+  <nav class="nav__links" aria-label="Sections">
+    <a href="index.html#install">Install</a>
+    <a href="index.html#process">Process</a>
+    <a href="index.html#work">Builds</a>
+    <a href="index.html#faq">Questions</a>
+  </nav>
+  <a class="btn btn--sm" href="https://www.instagram.com/westleyscustomzzz/" target="_blank" rel="noopener">Instagram</a>
+</header>
+
+<main id="main">
+
+<div class="bookhead">
+  <p class="eyebrow">Waddell, Arizona</p>
+  <h1>Tell us what you drive,<br><i>get a real number</i></h1>
+  <p class="lede">
+    A few screens, about two minutes. Labor and materials come back as one figure &mdash;
+    usually the same day.
+  </p>
+</div>
+
+<div class="book">
+  <div class="wiz" id="wiz">
+    <p class="wiz__count" id="wizCount">Step 1 of 6</p>
+    <span class="wiz__track"><span class="wiz__fill" id="wizFill"></span></span>
+  </div>
+
+  <form id="bookForm" novalidate>
+
+    <!-- 0 ── what -->
+    <fieldset class="step">
+      <div class="step__head"><span class="step__n">01</span><h2>What are we installing?</h2></div>
+      <p class="step__hint">Pick everything you're interested in. Nothing here locks you in &mdash; it just tells us what to price.</p>
+      <div class="tiles">
+        <input type="checkbox" id="s1" name="service" value="Starlight headliner"><label for="s1"><b>Starlight headliner</b><span>Fiber-optic stars through the roof lining</span></label>
+        <input type="checkbox" id="s2" name="service" value="Ambient lighting"><label for="s2"><b>Ambient lighting</b><span>Dash, doors, console, footwells, moonroof</span></label>
+        <input type="checkbox" id="s3" name="service" value="Blackout kit"><label for="s3"><b>Blackout kit</b><span>Quoted per vehicle</span></label>
+        <input type="checkbox" id="s4" name="service" value="Suede headliner"><label for="s4"><b>Suede headliner</b><span>The board rewrapped in black suede</span></label>
+        <input type="checkbox" id="s5" name="service" value="Suede pillars"><label for="s5"><b>Suede pillars</b><span>A, B and C pillars matched to the roof</span></label>
+        <input type="checkbox" id="s6" name="service" value="Suede visors"><label for="s6"><b>Suede visors</b><span>Visors and the surround around them</span></label>
+        <input type="checkbox" id="s7" name="service" value="Audio &amp; LED track bar"><label for="s7"><b>Audio &amp; LED track bar</b><span>Speakers, amp and light bar on one rail</span></label>
+      </div>
+    </fieldset>
+
+    <!-- 1 ── the vehicle -->
+    <fieldset class="step">
+      <div class="step__head"><span class="step__n">02</span><h2>What are you driving?</h2></div>
+      <p class="step__hint">The roof decides the job, so this is the part that actually sets the price.</p>
+      <div class="row">
+        <p class="field"><label for="year">Year</label><input type="text" id="year" inputmode="numeric" autocomplete="off" placeholder="2019"></p>
+        <p class="field"><label for="make">Make</label><input type="text" id="make" autocomplete="off" placeholder="Chevrolet"></p>
+        <p class="field"><label for="model">Model</label><input type="text" id="model" autocomplete="off" placeholder="Camaro SS"></p>
+      </div>
+      <p class="field">
+        <label>Roof</label>
+        <span class="chips">
+          <input type="radio" id="r1" name="roof" value="Solid roof" checked><label for="r1">Solid</label>
+          <input type="radio" id="r2" name="roof" value="Sunroof"><label for="r2">Sunroof</label>
+          <input type="radio" id="r3" name="roof" value="Moonroof"><label for="r3">Moonroof</label>
+          <input type="radio" id="r4" name="roof" value="Panoramic"><label for="r4">Panoramic</label>
+          <input type="radio" id="r5" name="roof" value="Roof type not sure"><label for="r5">Not sure</label>
+        </span>
+      </p>
+      <p class="field">
+        <label>Headliner right now</label>
+        <span class="chips">
+          <input type="radio" id="l1" name="liner" value="Factory light gray" checked><label for="l1">Factory gray</label>
+          <input type="radio" id="l2" name="liner" value="Factory black"><label for="l2">Factory black</label>
+          <input type="radio" id="l3" name="liner" value="Already suede"><label for="l3">Already suede</label>
+          <input type="radio" id="l4" name="liner" value="Sagging or damaged"><label for="l4">Sagging / damaged</label>
+        </span>
+      </p>
+    </fieldset>
+
+    <!-- 2 ── per-service options, only for what was picked on step 1 -->
+    <fieldset class="step" id="stepOpts">
+      <div class="step__head"><span class="step__n">03</span><h2>How you want it</h2></div>
+      <p class="step__hint">Only the parts you picked on the first screen. Ballpark is fine &mdash; the real numbers get confirmed off your roof photo.</p>
+
+      <div class="grp" data-svc="Starlight headliner" hidden>
+        <h3 class="grp__h">Starlight headliner</h3>
+        <p class="field">
+          <label for="stars">How many stars</label>
+          <select id="stars">
+            <option>400</option>
+            <option>600</option>
+            <option>800</option>
+            <option selected>1,000</option>
+            <option>1,200</option>
+            <option>1,500</option>
+            <option>2,000+</option>
+            <option>You tell me</option>
+          </select>
+        </p>
+        <p class="field">
+          <label id="exLbl">Add-ons</label>
+          <span class="hint">Twinkle, phone control and the full color range come standard on every install &mdash; no need to ask.</span>
+          <span class="chips" role="group" aria-labelledby="exLbl">
+            <input type="checkbox" id="e1" name="extra" value="Shooting stars" aria-controls="starsPanel"><label for="e1">Shooting stars</label>
+            <input type="checkbox" id="e2" name="extra" value="Custom shapes"><label for="e2">Custom shapes</label>
+            <input type="checkbox" id="e3" name="extra" value="Logo" aria-controls="logoPanel"><label for="e3">Logo</label>
+          </span>
+        </p>
+        <p class="field drawer drawer--sm" id="starsPanel" hidden>
+          <label for="shooting">How many shooting stars</label>
+          <select id="shooting">
+            <option selected>2</option>
+            <option>4</option>
+            <option>6</option>
+            <option>8</option>
+          </select>
+        </p>
+        <p class="field drawer" id="logoPanel" hidden>
+          <label for="logoNote">The logo you want up there</label>
+          <textarea id="logoNote" placeholder="Team badge over the passenger seat, about a foot wide, white fiber."></textarea>
+          <label for="logoFile">Upload a reference</label>
+          <input id="logoFile" type="file" accept="image/*" multiple>
+          <span class="hint">A photo, a screenshot or the logo file itself &mdash; whatever you have. Up to three.</span>
+        </p>
+      </div>
+
+      <div class="grp" data-svc="Ambient lighting" hidden>
+        <h3 class="grp__h">Ambient lighting</h3>
+        <p class="field">
+          <label for="zones">How many zones</label>
+          <select id="zones">
+            <option>1</option>
+            <option selected>2</option>
+            <option>3</option>
+            <option>You tell me</option>
+          </select>
+        </p>
+        <p class="field">
+          <label id="ambLbl">Where you want it</label>
+          <span class="chips" role="group" aria-labelledby="ambLbl">
+            <input type="checkbox" id="a1" name="amb" value="Dash" checked><label for="a1">Dash</label>
+            <input type="checkbox" id="a2" name="amb" value="Doors" checked><label for="a2">Doors</label>
+            <input type="checkbox" id="a3" name="amb" value="Console &amp; footwells"><label for="a3">Console &amp; footwells</label>
+            <input type="checkbox" id="a4" name="amb" value="Moonroof surround"><label for="a4">Moonroof surround</label>
+          </span>
+        </p>
+      </div>
+
+      <div class="grp" data-svc="Blackout kit" hidden>
+        <h3 class="grp__h">Blackout kit</h3>
+        <p class="field">
+          <label for="blackNote">What do you want blacked out?</label>
+          <textarea id="blackNote" placeholder="Whatever you have in mind — it gets quoted off this."></textarea>
+        </p>
+      </div>
+
+      <div class="grp" data-svc="Suede headliner,Suede pillars,Suede visors" hidden>
+        <h3 class="grp__h">Suede</h3>
+        <p class="field">
+          <label id="suedeLbl">Anything going with it</label>
+          <span class="chips" role="group" aria-labelledby="suedeLbl">
+            <input type="checkbox" id="u1" name="suede" value="Sunroof or moonroof surround"><label for="u1">Roof opening surround</label>
+            <input type="checkbox" id="u2" name="suede" value="Grab handles"><label for="u2">Grab handles</label>
+            <input type="checkbox" id="u3" name="suede" value="Overhead console"><label for="u3">Overhead console</label>
+          </span>
+        </p>
+      </div>
+
+      <div class="grp" data-svc="Audio &amp; LED track bar" hidden>
+        <h3 class="grp__h">Audio &amp; LED track bar</h3>
+        <p class="field">
+          <label id="trkLbl">What's going on the bar</label>
+          <span class="chips" role="group" aria-labelledby="trkLbl">
+            <input type="checkbox" id="t1" name="track" value="Speakers" checked><label for="t1">Speakers</label>
+            <input type="checkbox" id="t2" name="track" value="Amp"><label for="t2">Amp</label>
+            <input type="checkbox" id="t3" name="track" value="LED bar" checked><label for="t3">LED bar</label>
+            <input type="checkbox" id="t4" name="track" value="Not decided yet"><label for="t4">Not decided</label>
+          </span>
+        </p>
+      </div>
+    </fieldset>
+
+    <!-- 3 ── when -->
+    <fieldset class="step">
+      <div class="step__head"><span class="step__n">04</span><h2>When can it be dropped off?</h2></div>
+      <p class="step__hint">A big roof with suede is a two-day job. Pick the earliest day that works and we'll come back with what's actually open.</p>
+      <p class="field"><label for="date">Earliest date that works</label><input type="date" id="date"></p>
+      <p class="field">
+        <label>How firm is that?</label>
+        <span class="chips">
+          <input type="radio" id="f1" name="flex" value="Flexible" checked><label for="f1">Flexible</label>
+          <input type="radio" id="f2" name="flex" value="That week only"><label for="f2">That week only</label>
+          <input type="radio" id="f3" name="flex" value="As soon as possible"><label for="f3">ASAP</label>
+        </span>
+      </p>
+    </fieldset>
+
+    <!-- 4 ── you -->
+    <fieldset class="step">
+      <div class="step__head"><span class="step__n">05</span><h2>Where do we send the quote?</h2></div>
+      <p class="step__hint">A number or an Instagram handle is enough &mdash; whichever you actually check.</p>
+      <div class="row">
+        <p class="field"><label for="name">Name</label><input type="text" id="name" autocomplete="name" placeholder="First and last"></p>
+        <p class="field"><label for="phone">Phone</label><input type="tel" id="phone" autocomplete="tel" placeholder="(602) 555-0134"></p>
+      </div>
+      <div class="row">
+        <p class="field"><label for="email">Email <span class="opt-tag">&mdash; optional</span></label><input type="email" id="email" autocomplete="email" placeholder="you@email.com"></p>
+        <p class="field"><label for="ig">Instagram <span class="opt-tag">&mdash; optional</span></label><input type="text" id="ig" autocomplete="off" placeholder="@yourhandle"></p>
+      </div>
+      <p class="field">
+        <label>How'd you find us?</label>
+        <span class="chips">
+          <input type="radio" id="h1" name="found" value="Instagram" checked><label for="h1">Instagram</label>
+          <input type="radio" id="h2" name="found" value="Word of mouth"><label for="h2">Word of mouth</label>
+          <input type="radio" id="h3" name="found" value="Saw one in person"><label for="h3">Saw one in person</label>
+          <input type="radio" id="h4" name="found" value="Google"><label for="h4">Google</label>
+        </span>
+      </p>
+      <p class="field"><label for="notes">Anything else <span class="opt-tag">&mdash; optional</span></label><textarea id="notes" placeholder="Link a photo of the roof, or tell us what you're picturing."></textarea></p>
+      <p class="hp"><label for="website">Leave this empty</label><input type="text" id="website" tabindex="-1" autocomplete="off"></p>
+    </fieldset>
+
+    <!-- 5 ── review -->
+    <fieldset class="step">
+      <div class="step__head"><span class="step__n">06</span><h2>Check it over</h2></div>
+      <p class="step__hint">Edit anything that's off, then send it.</p>
+      <dl class="review" id="reviewOut"></dl>
+    </fieldset>
+
+    <div class="wiz__nav">
+      <button class="btn btn--ghost" type="button" id="wizBack" hidden>Back</button>
+      <button class="btn" type="button" id="wizNext">Next</button>
+      <button class="btn" type="submit" id="wizSend" hidden>Send it</button>
+      <p class="status" id="status" role="status" aria-live="polite"></p>
+    </div>
+  </form>
+</div>
+
+<section class="done" id="done" hidden>
+  <div class="done__in">
+    <img class="done__logo" src="images/logo.png" alt="" width="760" height="361">
+    <h2>That's in.</h2>
+    <p>We'll come back with a real number &mdash; labor and materials in one figure. Usually the same day.</p>
+    <a class="btn btn--ghost" href="index.html">Back to the site</a>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="foot__brand">
+    <a class="brand" href="index.html" aria-label="Royalty Lighting, home">
+      <img src="images/logo.png" alt="Royalty Lighting" width="760" height="361" loading="lazy">
+    </a>
+    <span class="foot__where">Starlight &amp; custom lighting &middot; Waddell, AZ</span>
+  </div>
+  <nav class="foot__links" aria-label="Footer">
+    <a href="index.html">Home</a>
+    <a href="https://www.instagram.com/westleyscustomzzz/" target="_blank" rel="noopener">Instagram</a>
+  </nav>
+  <p class="foot__fine">&copy; <span id="yr">2026</span> Royalty Lighting. Waddell, Arizona.</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

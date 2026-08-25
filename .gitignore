@@ -1,0 +1,5 @@
+# Raw camera media dropped in by hand — ~100MB of HEIC and MOV. The derived
+# files in images/ and video/ are what actually ship, and they're in the repo.
+_originals/
+
+.DS_Store
