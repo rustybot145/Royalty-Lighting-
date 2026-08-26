@@ -53,3 +53,18 @@ most of what's on the feed.
    1600px JPEG and posted as `attachments` on `/api/book`. With no endpoint the
    handoff tries `navigator.share` first so the picture stays attached, then
    SMS, then clipboard + Instagram DM.
+7. **Quote emails (Resend).** `api/book.js` is a Vercel serverless function that
+   turns a submitted form into an email. It sends to `royaltylighting1@gmail.com`
+   and sets `reply_to` to whatever address the customer left, so replying goes
+   straight back to them. Logo uploads ride along as attachments, capped at three.
+
+   To make it live, set **`RESEND_API_KEY`** in the Vercel project's environment
+   variables (Settings → Environment Variables). **Never put the key in a file in
+   this repo — the repo is public.** `BOOKING_TO` and `BOOKING_FROM` are optional
+   overrides.
+
+   Until a domain is verified in Resend, `onboarding@resend.dev` only delivers to
+   the Resend account's own address. Once `royaltylighting.com` (or whatever the
+   domain ends up being) is verified, set `BOOKING_FROM` to an address on it.
+
+   Test it without sending anything: `node api/book.test.js`
