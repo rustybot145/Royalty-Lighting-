@@ -116,6 +116,14 @@ const WORK = [
    "A headliner board being wrapped in black suede on the floor"],
   ["p", "in-progress", "Mid build", "Routing pulled and taped off",
    "A headliner mid-build with the fiber routing pulled through and taped down across the panel"],
+  ["p", "suede-installed", "Suede headliner", "Back in the vehicle",
+   "A black suede headliner installed, seen from the open door looking up, with the sunroof opening trimmed in the same suede"],
+  ["p", "diamond-stitch", "Diamond stitch", "A stitched run through the suede",
+   "A black suede headliner leaning against a vehicle, with a diamond-stitched strip running down the center and across the back edge"],
+  ["p", "roof-speakers", "Speakers in the roof", "Four set into the suede",
+   "A suede-wrapped headliner laid out on the driveway with four speakers mounted in a row along the front edge"],
+  ["p", "amp-rack", "Amp rack", "Mounted out of sight",
+   "An amplifier and a line-output converter mounted on a wood board behind an interior panel"],
 ];
 
 const grid = $("#work-grid");
